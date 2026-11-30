@@ -1,6 +1,6 @@
 # Goose IaC Portal: Overview
 
-> This document uses ASD-STE100 Simplified Technical English.
+> NOTE: This document uses ASD-STE100 Simplified Technical English. See also: [DESIGN.md](DESIGN.md) (why each part was chosen), [SECURITY-FAQ.md](SECURITY-FAQ.md) (the security controls as short answers) and [REBUILD.md](REBUILD.md) (a brief to build the same tool again).
 
 ## 1. Purpose
 
@@ -8,7 +8,7 @@ Goose IaC Portal is a desktop app that writes Infrastructure as Code for Azure. 
 
 The app does these jobs:
 
-- It shows 10 common Azure resources, Microsoft Sentinel analytics rules and Azure Monitor alerts in categories.
+- It shows 15 common Azure resources, Microsoft Sentinel analytics rules and Azure Monitor alerts in categories.
 - It checks each form value against the Azure name and range rules.
 - It writes the same resource as Terraform (azurerm 4.x), Bicep and ARM JSON.
 - It keeps passwords and SSH keys out of the code. They become deploy-time parameters.
@@ -19,7 +19,7 @@ The app does these jobs:
 |---|---|---|
 | `app.py` | The tkinter GUI: resource tree, form, code tabs, **Copy** and **Save…** buttons, the goose | Write: a file that you select in the dialog that **Save…** opens. Clipboard. |
 | `iac.py` | The resource catalog, the validation, and the three code renderers | None |
-| `test_iac.py` | 118 unit tests: validation limits, escapes, secrets, conditional output, Sentinel rules, alerts | None |
+| `test_iac.py` | 120 unit tests: validation limits, escapes, secrets, conditional output, Sentinel rules, alerts | None |
 
 The 15 resource types:
 
